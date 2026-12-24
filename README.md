@@ -16,7 +16,7 @@ I build and maintain a production system at GovPass, from the database and REST 
 
 ## What I have delivered at work
 
-- **Billing:** fixed the calculation and changed it to run in real time, so invoices match what was used.
+- **Billing:** fixed an error that caused a 10% revenue loss and changed the calculation to run in real time.
 - **Quotes:** built a module with a kanban board, PDF documents and customer messages.
 - **Automation:** automated requests and status checks on external web portals with Selenium.
 - **Documents:** built a PDF reader that extracts vehicle data and replaced manual typing.
