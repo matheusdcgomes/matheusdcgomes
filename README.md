@@ -4,7 +4,7 @@
 
 I build and maintain a production system at GovPass, from the database and REST API to the web interface. In 1.5 years there I went from intern to full-time developer.
 
-**[Portfolio](https://matheusdcgomes.github.io/)** | **[Resume (PDF)](https://matheusdcgomes.github.io/matheus-gomes-cv-en.pdf)** | **[LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)** | **[Email](mailto:matheus.carlo2015@gmail.com)** | **[Em português](https://matheusdcgomes.github.io/pt/)**
+**[Portfolio](https://matheusdcgomes.github.io/)** | **[Resume (PDF)](https://matheusdcgomes.github.io/matheus-gomes-cv-en.pdf)** | **[LinkedIn](https://www.linkedin.com/in/matheusdcgomes/)** | **[Email](mailto:matheus.carlo2015@gmail.com)** | **[Em português](https://matheusdcgomes.github.io/pt/)**
 
 | At a glance | |
 |---|---|
