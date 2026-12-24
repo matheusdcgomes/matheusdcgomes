@@ -52,6 +52,8 @@ A mobile app and API that let hikers send an SOS without signal and help rescue 
 - **No duplicate search:** a database constraint stops two teams from creating the same 100 m × 100 m cell.
 - **Stack:** Java 21, Spring Boot 4, PostgreSQL, Docker, AWS EC2, Flutter, SQLite.
 
+**Source code:** [Safe-Route-API](https://github.com/MatheusGomeesDev/Safe-Route-API) (Java, Spring Boot) and [Safe-Route-APP](https://github.com/MatheusGomeesDev/Safe-Route-APP) (Flutter).
+
 [Read the technical decisions](https://matheusgomeesdev.github.io/projects/saferoute/). Map data © OpenStreetMap contributors; the people shown are fictional.
 
 ## Contributions
