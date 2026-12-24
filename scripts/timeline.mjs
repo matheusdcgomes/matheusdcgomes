@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
-const USER = "MatheusGomeesDev";
+const USER = "matheusdcgomes";
 const SEEDED_UNTIL = "2026-12-24";
 const path = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
 const read = (p) => JSON.parse(readFileSync(path(p), "utf8"));

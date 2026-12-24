@@ -4,7 +4,7 @@
 
 I build and maintain a production system at GovPass, from the database and REST API to the web interface. In 1.5 years there I went from intern to full-time developer.
 
-**[Portfolio](https://matheusgomeesdev.github.io/)** | **[Resume (PDF)](https://matheusgomeesdev.github.io/matheus-gomes-cv-en.pdf)** | **[LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)** | **[Email](mailto:matheus.carlo2015@gmail.com)** | **[Em português](https://matheusgomeesdev.github.io/pt/)**
+**[Portfolio](https://matheusdcgomes.github.io/)** | **[Resume (PDF)](https://matheusdcgomes.github.io/matheus-gomes-cv-en.pdf)** | **[LinkedIn](https://www.linkedin.com/in/matheusgomesdev/)** | **[Email](mailto:matheus.carlo2015@gmail.com)** | **[Em português](https://matheusdcgomes.github.io/pt/)**
 
 | At a glance | |
 |---|---|
@@ -43,22 +43,22 @@ I build and maintain a production system at GovPass, from the database and REST 
 A mobile app and API that let hikers send an SOS without signal and help rescue teams split the search area. Team capstone project in 2026. I wrote the code of the API and the app.
 
 <p>
-  <a href="https://matheusgomeesdev.github.io/projects/saferoute/"><img src="assets/home.png" width="200" alt="App home with a hike in progress and the SOS button"></a>
-  <a href="https://matheusgomeesdev.github.io/projects/saferoute/"><img src="assets/sos.png" width="200" alt="SOS confirmation explaining that the alert is saved without internet"></a>
-  <a href="https://matheusgomeesdev.github.io/projects/saferoute/"><img src="assets/rescue-grid.png" width="200" alt="Map with the search grid around the SOS position"></a>
+  <a href="https://matheusdcgomes.github.io/projects/saferoute/"><img src="assets/home.png" width="200" alt="App home with a hike in progress and the SOS button"></a>
+  <a href="https://matheusdcgomes.github.io/projects/saferoute/"><img src="assets/sos.png" width="200" alt="SOS confirmation explaining that the alert is saved without internet"></a>
+  <a href="https://matheusdcgomes.github.io/projects/saferoute/"><img src="assets/rescue-grid.png" width="200" alt="Map with the search grid around the SOS position"></a>
 </p>
 
 - **Works offline:** the phone stores the SOS and GPS points and sends them when the connection returns, keeping the time the alert was triggered.
 - **No duplicate search:** a database constraint stops two teams from creating the same 100 m × 100 m cell.
 - **Stack:** Java 21, Spring Boot 4, PostgreSQL, Docker, AWS EC2, Flutter, SQLite.
 
-**Source code:** [Safe-Route-API](https://github.com/MatheusGomeesDev/Safe-Route-API) (Java, Spring Boot) and [Safe-Route-APP](https://github.com/MatheusGomeesDev/Safe-Route-APP) (Flutter).
+**Source code:** [Safe-Route-API](https://github.com/matheusdcgomes/Safe-Route-API) (Java, Spring Boot) and [Safe-Route-APP](https://github.com/matheusdcgomes/Safe-Route-APP) (Flutter).
 
-[Read the technical decisions](https://matheusgomeesdev.github.io/projects/saferoute/). Map data © OpenStreetMap contributors; the people shown are fictional.
+[Read the technical decisions](https://matheusdcgomes.github.io/projects/saferoute/). Map data © OpenStreetMap contributors; the people shown are fictional.
 
 ## Contributions
 
-<a href="https://matheusgomeesdev.github.io/contributions/">
+<a href="https://matheusdcgomes.github.io/contributions/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
     <img src="assets/contributions-light.svg" width="100%" alt="Contribution calendar for the last 18 months, combining GitHub and GitLab">
