@@ -38,8 +38,8 @@ const CELL = 8, STEP = 10, LEFT = 30, TOP = 62;
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const level = (n) => (n === 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 7 ? 3 : 4);
 const themes = {
-  light: { ink: "#1f2328", muted: "#59636e", ramp: ["#efefef", "#9dc8f7", "#519ced", "#2370cd", "#0e3d7e"] },
-  dark: { ink: "#f0f6fc", muted: "#9198a1", ramp: ["#262b33", "#0f4a96", "#1b64be", "#519ced", "#b6d5f8"] },
+  light: { ink: "#1f2328", muted: "#59636e", ramp: ["#eceff4", "#f8dca6", "#ecb653", "#bf7f1f", "#74490d"] },
+  dark: { ink: "#f0f6fc", muted: "#9198a1", ramp: ["#1e2840", "#5f4e33", "#97733c", "#cd9b4c", "#f9d595"] },
 };
 
 for (const [name, theme] of Object.entries(themes)) {
